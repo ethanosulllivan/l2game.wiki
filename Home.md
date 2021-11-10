@@ -1,11 +1,11 @@
 Welcome to the l2game wiki!
 
-game - dungeon crawler.
+game - enemy dodging.
 
-aim - to find your way through the dungeon, avoid enemy's, find treasure, don't die. 
+aim -  avoid enemy's, find treasure, don't die. 
 
-win - finding treasure and escaping with it.
+win - not able to win. collect as much treasure as possible.
 
-loss - dying without exiting the dungeon.
+loss - touching enemies.
 
 controls - w (up), a (left), s(down), d(right).
